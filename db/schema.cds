@@ -1,46 +1,36 @@
+/*
+ * schema.cds
+ * ---------------------------------------------------------------------
+ * Business entities of the Vacation & Traveller Management application.
+ * Reusable code lists and types are defined in ./common.cds.
+ * Field titles are i18n keys, resolved from db/i18n/*.properties.
+ */
 namespace anubhav.claude;
 
-using { sap } from '@sap/cds/common';
 using { cuid, Currency, managed } from '@sap/cds/common';
+using { anubhav.claude.AddressType, anubhav.claude.Status, anubhav.claude.Role } from './common';
 
-// ---------- Code lists ----------
-
-// Home, Office, Permanent, Temporary
-entity AddressTypes : sap.common.CodeList {
-  key code : String(1);
-}
-
-// Active, Inactive, Suspended
-entity TravellerStatus : sap.common.CodeList {
-  key code : String(1);
-}
-
-// ---------- Types ----------
-
-type AddressType : Association to AddressTypes;
-type Status      : Association to TravellerStatus;
-
-// ---------- Main entities ----------
+// ---------- Business entities ----------
 
 entity Destinations : cuid {
-  address    : String(255);
-  city       : String(40);
-  postalCode : String(8);
-  country    : String(40);
-  traveller  : Association to Travellers;
+  address    : String(255) @title: '{i18n>DestinationAddress}';
+  city       : String(40)  @title: '{i18n>City}';
+  postalCode : String(8)   @title: '{i18n>PostalCode}';
+  country    : String(40)  @title: '{i18n>Country}';
+  traveller  : Association to Travellers @title: '{i18n>Traveller}';
 }
 
 entity Travellers : cuid, managed {
-  userName  : String(255) @mandatory;
-  firstName : String(255);
-  lastName  : String(255);
-  contacts  : Composition of many Contacts on contacts.traveller = $self;
-  gender    : String(10);
-  age       : Integer;
-  status    : Status default 'A';
-  createdBy : String(40);
-  address   : Composition of Destinations;
-  vacations : Composition of many Vacations on vacations.traveller = $self;
+  userName  : String(255) @mandatory @title: '{i18n>UserName}';
+  firstName : String(255) @title: '{i18n>FirstName}';
+  lastName  : String(255) @title: '{i18n>LastName}';
+  contacts  : Composition of many Contacts on contacts.traveller = $self @title: '{i18n>Contacts}';
+  gender    : String(10) @title: '{i18n>Gender}';
+  age       : Integer @title: '{i18n>Age}';
+  status    : Status default 'A' @title: '{i18n>Status}';
+  createdBy : String(40) @title: '{i18n>CreatedBy}';
+  address   : Composition of Destinations @title: '{i18n>TravellerAddress}';
+  vacations : Composition of many Vacations on vacations.traveller = $self @title: '{i18n>Vacations}';
 }
 
 annotate Travellers with {
@@ -48,34 +38,35 @@ annotate Travellers with {
 };
 
 entity Contacts : cuid {
-  type      : AddressType;
-  address   : String(255);
-  traveller : Association to Travellers;
+  type      : AddressType @title: '{i18n>AddressType}';
+  address   : String(255) @title: '{i18n>ContactDetail}';
+  traveller : Association to Travellers @title: '{i18n>Traveller}';
 }
 
 entity Vacations : cuid {
-  name        : String(255);
-  budget      : Decimal(10, 2);
-  currency    : Currency;
-  description : String(1024);
-  startsAt    : DateTime;
-  endsAt      : DateTime;
-  traveller   : Association to Travellers;
-}
-
-// ---------- Users & roles ----------
-
-// ADMIN, TRAVELLER, AGENT
-entity Roles : sap.common.CodeList {
-  key code : String(10);
+  name        : String(255) @title: '{i18n>VacationName}';
+  budget      : Decimal(10, 2) @title: '{i18n>Budget}';
+  currency    : Currency @title: '{i18n>Currency}';
+  description : String(1024) @title: '{i18n>Description}';
+  startsAt    : DateTime @title: '{i18n>StartsAt}';
+  endsAt      : DateTime @title: '{i18n>EndsAt}';
+  traveller   : Association to Travellers @title: '{i18n>Traveller}';
 }
 
 entity AppUsers : cuid, managed {
-  userName    : String(100) @mandatory;
-  email       : String(255) @mandatory;
-  fullName    : String(255);
-  role        : Association to Roles;
-  isActive    : Boolean default true;
-  lastLoginAt : DateTime;
-  traveller   : Association to Travellers; // optional: set only if the user is a traveller
+  userName    : String(100) @mandatory @title: '{i18n>UserName}';
+  email       : String(255) @mandatory @title: '{i18n>Email}';
+  fullName    : String(255) @title: '{i18n>FullName}';
+  role        : Role @title: '{i18n>Role}';
+  isActive    : Boolean default true @title: '{i18n>IsActive}';
+  lastLoginAt : DateTime @title: '{i18n>LastLoginAt}';
+  traveller   : Association to Travellers @title: '{i18n>Traveller}'; // optional: set only if the user is a traveller
 }
+
+// ---------- Titles for the ID key inherited from cuid ----------
+
+annotate Destinations with { ID @title: '{i18n>DestinationID}' };
+annotate Travellers   with { ID @title: '{i18n>TravellerID}' };
+annotate Contacts     with { ID @title: '{i18n>ContactID}' };
+annotate Vacations    with { ID @title: '{i18n>VacationID}' };
+annotate AppUsers     with { ID @title: '{i18n>AppUserID}' };
