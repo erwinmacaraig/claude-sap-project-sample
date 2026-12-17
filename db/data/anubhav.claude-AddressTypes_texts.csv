@@ -1,0 +1,9 @@
+locale;code;name;descr
+en;H;Home;Home address for personal communication
+en;O;Office;Work address for business communication
+en;P;Permanent;Permanent residential address
+en;T;Temporary;Temporary stay address
+de;H;Privat;Privatadresse für persönliche Kommunikation
+de;O;Büro;Geschäftsadresse für berufliche Kommunikation
+de;P;Dauerwohnsitz;Dauerhafte Wohnanschrift
+de;T;Vorübergehend;Adresse für einen vorübergehenden Aufenthalt

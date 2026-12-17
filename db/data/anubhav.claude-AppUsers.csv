@@ -1,0 +1,13 @@
+ID;userName;email;fullName;role_code;isActive;lastLoginAt;traveller_ID;createdBy;createdAt;modifiedAt
+e5f6a7b8-0000-4000-8000-000000000001;olivia.bennett;olivia.bennett@travelapp.com;Olivia Bennett;ADMIN;true;2026-12-17T07:45:00Z;;system;2026-01-05T08:00:00Z;2026-12-17T07:45:00Z
+e5f6a7b8-0000-4000-8000-000000000002;rajesh.nair;rajesh.nair@travelapp.com;Rajesh Nair;ADMIN;true;2026-12-16T15:20:00Z;;system;2026-01-05T08:10:00Z;2026-12-16T15:20:00Z
+e5f6a7b8-0000-4000-8000-000000000003;sandra.lopez;sandra.lopez@travelapp.com;Sandra Lopez;AGENT;true;2026-12-17T06:30:00Z;;olivia.bennett;2026-01-20T09:00:00Z;2026-12-17T06:30:00Z
+e5f6a7b8-0000-4000-8000-000000000004;hiro.yamamoto;hiro.yamamoto@travelapp.com;Hiro Yamamoto;AGENT;true;2026-12-15T23:10:00Z;;olivia.bennett;2026-01-20T09:05:00Z;2026-12-15T23:10:00Z
+e5f6a7b8-0000-4000-8000-000000000005;fatima.alhassan;fatima.alhassan@travelapp.com;Fatima Al-Hassan;AGENT;false;2026-09-30T12:00:00Z;;olivia.bennett;2026-02-02T10:00:00Z;2026-10-01T09:00:00Z
+e5f6a7b8-0000-4000-8000-000000000006;aarav.sharma;aarav.sharma@example.com;Aarav Sharma;TRAVELLER;true;2026-12-14T18:05:00Z;a1b2c3d4-0000-4000-8000-000000000001;system;2026-01-12T09:20:00Z;2026-12-14T18:05:00Z
+e5f6a7b8-0000-4000-8000-000000000007;emily.johnson;emily.johnson@example.com;Emily Johnson;TRAVELLER;true;2026-12-16T21:40:00Z;a1b2c3d4-0000-4000-8000-000000000002;system;2026-02-03T11:05:00Z;2026-12-16T21:40:00Z
+e5f6a7b8-0000-4000-8000-000000000008;lukas.mueller;lukas.mueller@example.de;Lukas Müller;TRAVELLER;false;2026-10-27T16:10:00Z;a1b2c3d4-0000-4000-8000-000000000003;system;2026-02-18T08:50:00Z;2026-10-28T08:00:00Z
+e5f6a7b8-0000-4000-8000-000000000009;mei.tanaka;mei.tanaka@example.jp;Mei Tanaka;TRAVELLER;true;2026-12-13T04:25:00Z;a1b2c3d4-0000-4000-8000-000000000004;system;2026-03-07T02:35:00Z;2026-12-13T04:25:00Z
+e5f6a7b8-0000-4000-8000-000000000010;priya.patel;priya.patel@example.in;Priya Patel;TRAVELLER;true;2026-12-17T05:55:00Z;a1b2c3d4-0000-4000-8000-000000000005;system;2026-03-25T13:25:00Z;2026-12-17T05:55:00Z
+e5f6a7b8-0000-4000-8000-000000000011;sofia.rossi;sofia.rossi@example.it;Sofia Rossi;TRAVELLER;true;2026-12-10T18:20:00Z;a1b2c3d4-0000-4000-8000-000000000007;system;2026-05-02T10:15:00Z;2026-12-10T18:20:00Z
+e5f6a7b8-0000-4000-8000-000000000012;anna.kowalski;anna.kowalski@example.pl;Anna Kowalski;TRAVELLER;true;2026-12-12T20:35:00Z;a1b2c3d4-0000-4000-8000-000000000010;system;2026-07-14T09:05:00Z;2026-12-12T20:35:00Z

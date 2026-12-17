@@ -1,0 +1,11 @@
+ID;userName;firstName;lastName;gender;age;status_code;createdBy;createdAt;modifiedAt
+a1b2c3d4-0000-4000-8000-000000000001;aarav.sharma;Aarav;Sharma;Male;34;A;admin@travelapp.com;2026-01-12T09:15:00Z;2026-11-20T14:30:00Z
+a1b2c3d4-0000-4000-8000-000000000002;emily.johnson;Emily;Johnson;Female;29;A;admin@travelapp.com;2026-02-03T11:00:00Z;2026-12-01T10:05:00Z
+a1b2c3d4-0000-4000-8000-000000000003;lukas.mueller;Lukas;Müller;Male;41;A;agent.lopez@travelapp.com;2026-02-18T08:45:00Z;2026-10-27T16:20:00Z
+a1b2c3d4-0000-4000-8000-000000000004;mei.tanaka;Mei;Tanaka;Female;27;A;agent.yamamoto@travelapp.com;2026-03-07T02:30:00Z;2026-11-30T07:10:00Z
+a1b2c3d4-0000-4000-8000-000000000005;priya.patel;Priya;Patel;Female;38;A;admin@travelapp.com;2026-03-25T13:20:00Z;2026-12-05T09:45:00Z
+a1b2c3d4-0000-4000-8000-000000000006;carlos.rodriguez;Carlos;Rodriguez;Male;52;I;agent.lopez@travelapp.com;2026-04-10T15:05:00Z;2026-09-14T12:00:00Z
+a1b2c3d4-0000-4000-8000-000000000007;sofia.rossi;Sofia;Rossi;Female;45;A;agent.hassan@travelapp.com;2026-05-02T10:10:00Z;2026-12-10T18:25:00Z
+a1b2c3d4-0000-4000-8000-000000000008;wei.chen;Wei;Chen;Male;31;A;agent.yamamoto@travelapp.com;2026-05-21T04:40:00Z;2026-11-15T03:55:00Z
+a1b2c3d4-0000-4000-8000-000000000009;james.oconnor;James;O'Connor;Male;65;I;admin@travelapp.com;2026-06-08T17:30:00Z;2026-08-22T11:15:00Z
+a1b2c3d4-0000-4000-8000-000000000010;anna.kowalski;Anna;Kowalski;Female;22;A;agent.hassan@travelapp.com;2026-07-14T09:00:00Z;2026-12-12T20:40:00Z
